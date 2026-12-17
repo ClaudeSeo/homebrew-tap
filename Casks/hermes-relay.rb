@@ -1,6 +1,6 @@
 cask "hermes-relay" do
-  version "0.0.3"
-  sha256 "d7acf226f88d9b1d47eb0aad48a1b345b3aab12a1d9fd7aae50844e328e9e1f0"
+  version "0.0.4"
+  sha256 "06c25ef71687ae791e2959c602b75344242d931e0a4e03256506c327942465f8"
 
   url "https://github.com/ClaudeSeo/homebrew-tap/releases/download/hermes-relay-v#{version}/hermes-relay-#{version}-darwin-arm64.dmg"
   name "Hermes Relay"
